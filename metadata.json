@@ -1,0 +1,6 @@
+{
+  "name": "Surron Wheelie",
+  "description": "A 2D Surron wheelie stunt game where you balance on the rear wheel and spam tricks with keys 1 through 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
